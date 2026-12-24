@@ -25,6 +25,12 @@ Primary: adults aged 18–30 in selected Indian urban and semi-urban locations i
 ## Channels
 Instagram and Facebook for awareness and engagement; Google Search for high-intent discovery; YouTube Shorts for video storytelling; LinkedIn for company credibility; Snapchat as an optional small test.
 
+## Dashboard preview
+
+![OMKAR NATURALS campaign dashboard](dashboard-preview.svg)
+
+[Open interactive dashboard](dashboard.html)
+
 ## Project files
 - [Campaign strategy](campaign-strategy.md)
 - [Ad copies and creative concepts](ad-copies.md)
