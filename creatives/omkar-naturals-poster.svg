@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f5e8"/><stop offset="1" stop-color="#dce9c8"/></linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffef4"/><stop offset="1" stop-color="#d7dfc0"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <g fill="#2f6b35" opacity=".16"><circle cx="920" cy="150" r="190"/><circle cx="120" cy="1120" r="210"/></g>
+  <g fill="#2f6b35"><path d="M90 210 Q145 95 245 105 Q220 205 90 210Z"/><path d="M225 145 Q265 30 365 45 Q350 145 225 145Z"/></g>
+  <text x="80" y="315" font-family="Georgia,serif" font-size="82" font-weight="bold" fill="#174b28">OMKAR</text>
+  <text x="85" y="370" font-family="Arial,sans-serif" font-size="35" letter-spacing="12" fill="#376a3b">NATURALS</text>
+  <text x="85" y="420" font-family="Arial,sans-serif" font-size="22" fill="#52634b">A UNIT OF OMKAR PVT. LTD.</text>
+  <text x="80" y="565" font-family="Georgia,serif" font-size="68" font-weight="bold" fill="#174b28">Healthy Hair,</text>
+  <text x="80" y="645" font-family="Georgia,serif" font-size="68" font-style="italic" fill="#4b8b37">Naturally Beautiful.</text>
+  <rect x="665" y="440" width="280" height="620" rx="68" fill="url(#bottle)" stroke="#78945b" stroke-width="5"/>
+  <rect x="755" y="365" width="100" height="100" rx="18" fill="#174b28"/>
+  <rect x="690" y="710" width="230" height="170" rx="22" fill="#245b32"/>
+  <text x="805" y="770" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#fff">OMKAR</text>
+  <text x="805" y="810" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#fff">NATURALS</text>
+  <text x="805" y="850" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#fff">HERBAL SHAMPOO</text>
+  <text x="805" y="925" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#36533a">Amla • Aloe Vera</text>
+  <text x="805" y="955" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#36533a">Hibiscus</text>
+  <g font-family="Arial,sans-serif" fill="#234c2c"><text x="85" y="790" font-size="30" font-weight="bold">A nature-inspired</text><text x="85" y="835" font-size="30" font-weight="bold">hair-care concept</text><text x="85" y="920" font-size="24">Discover the OMKAR NATURALS</text><text x="85" y="958" font-size="24">story and follow our launch.</text></g>
+  <rect x="80" y="1110" width="920" height="120" rx="32" fill="#245b32"/>
+  <text x="540" y="1185" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="bold" fill="#fff">#LoveYourHairNaturally</text>
+  <text x="540" y="1290" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#52634b">ACADEMIC CAMPAIGN CONCEPT • NOT A LIVE PRODUCT CLAIM</text>
+</svg>
